@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T02:33:45Z",
+ "generated_at": "2026-11-30T13:12:29Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 21,
+ "count": 20,
  "jobs": [
   {
    "id": "oracle:hdjq.fa.us2.oraclecloud.com:26014629",
@@ -34,28 +34,6 @@
    "stipend": null,
    "skills": [
     "SQL"
-   ],
-   "source": "lever"
-  },
-  {
-   "id": "lever:meesho:73db1822-f3de-4f9f-a2b3-944ea0b03702",
-   "company": "Meesho",
-   "title": "Software Engineer I - Backend  (Kirana Club)",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
-   "posted_at": "2026-11-18T11:54:54Z",
-   "first_seen_at": "2026-11-27T16:27:52Z",
-   "salary": null,
-   "stipend": null,
-   "skills": [
-    "Python",
-    "TypeScript",
-    "SQL",
-    "LLMs",
-    "React"
    ],
    "source": "lever"
   },
