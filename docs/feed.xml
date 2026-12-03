@@ -5,7 +5,23 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-02T01:36:52Z</updated>
+  <updated>2026-12-03T01:52:05Z</updated>
+  <entry>
+    <id>urn:intern-engine:greenhouse:smartsheet:8437604</id>
+    <title>Smartsheet: System Engineer ll</title>
+    <link href="https://job-boards.greenhouse.io/smartsheet/jobs/8437604"/>
+    <updated>2026-12-03T01:52:05Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · Bangalore, INDIA · Python, Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1</id>
+    <title>agilon health: Associate Software Engineer</title>
+    <link href="https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1"/>
+    <updated>2026-12-03T01:52:05Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · India_Bangalore</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:aeratechnology:df1fa5a4-db11-4bd1-95a7-79c08b3109d2</id>
     <title>Aera Technology: Associate Developer Support Engineer</title>
