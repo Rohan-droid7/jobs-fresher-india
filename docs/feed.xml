@@ -5,7 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-04T04:06:03Z</updated>
+  <updated>2026-12-04T14:34:45Z</updated>
   <entry>
     <id>urn:intern-engine:greenhouse:point72:8932971002</id>
     <title>Point72: System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune</title>
@@ -21,14 +21,6 @@
     <updated>2026-12-04T04:06:03Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Other · Bangalore, Karnataka, India</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheet:8437604</id>
-    <title>Smartsheet: System Engineer ll</title>
-    <link href="https://job-boards.greenhouse.io/smartsheet/jobs/8437604"/>
-    <updated>2026-12-03T01:52:05Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · Bangalore, INDIA · Python, Linux</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1</id>
@@ -111,6 +103,14 @@
     <summary>new_grad · Software · Goa</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:greenhouse:newrelic:5467941008</id>
+    <title>New Relic: Software Engineer 1</title>
+    <link href="https://job-boards.greenhouse.io/newrelic/jobs/5467941008"/>
+    <updated>2026-11-06T10:01:51Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · Hyderabad, India · Java, AWS, GCP, Azure, Kubernetes</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:workday:cigna:/job/Bengaluru-India/Automation-Engineer-Associate-Analysts---Cigna-Healthcare_26013237</id>
     <title>Cigna Group: Automation Engineer Associate Analyst - Cigna Healthcare</title>
     <link href="https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Automation-Engineer-Associate-Analysts---Cigna-Healthcare_26013237"/>
@@ -157,6 +157,14 @@
     <updated>2026-10-27T13:03:51Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · India GCC-Puppalaguda Village · Python, C#, Rust, LLMs, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:mykaarma:854ee9f5-885b-4c76-8e6f-0330a11cdc54</id>
+    <title>Mykaarma: Software Developer I</title>
+    <link href="https://ats.rippling.com/mykaarma/jobs/854ee9f5-885b-4c76-8e6f-0330a11cdc54"/>
+    <updated>2026-10-03T17:00:04Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · NOIDA, India</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:aspentech:/job/Noida/Software-Quality-Engineer-I_R9206</id>
