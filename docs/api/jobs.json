@@ -1,8 +1,33 @@
 {
- "generated_at": "2026-12-05T17:52:08Z",
+ "generated_at": "2026-12-05T23:55:06Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
  "count": 23,
  "jobs": [
+  {
+   "id": "workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
+   "company": "agilon health",
+   "title": "Associate Software Engineer",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "India_Bangalore",
+   "url": "https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
+   "posted_at": "2026-12-04T00:00:00Z",
+   "first_seen_at": "2026-12-03T01:52:05Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Python",
+    "Java",
+    "C#",
+    "TypeScript",
+    "JavaScript",
+    "SQL",
+    "React",
+    "Angular"
+   ],
+   "source": "workday"
+  },
   {
    "id": "greenhouse:point72:8932971002",
    "company": "Point72",
@@ -406,22 +431,6 @@
    "skills": [
     "Python"
    ],
-   "source": "workday"
-  },
-  {
-   "id": "workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
-   "company": "agilon health",
-   "title": "Associate Software Engineer",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Software",
-   "location": "India_Bangalore",
-   "url": "https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
-   "posted_at": null,
-   "first_seen_at": "2026-12-03T01:52:05Z",
-   "salary": null,
-   "stipend": null,
-   "skills": null,
    "source": "workday"
   },
   {
