@@ -5,7 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-05T23:55:06Z</updated>
+  <updated>2026-12-06T06:28:38Z</updated>
   <entry>
     <id>urn:intern-engine:greenhouse:point72:8932971002</id>
     <title>Point72: System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune</title>
@@ -63,20 +63,12 @@
     <summary>new_grad · Software · Hyderabad, Telangana, India</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:crowe:/job/Hyderabad-Telangana-India/Junior-AI-Functional-Consultant_R-52650</id>
-    <title>Crowe: Junior AI Functional Consultant</title>
-    <link href="https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Junior-AI-Functional-Consultant_R-52650"/>
-    <updated>2026-11-13T09:58:47Z</updated>
+    <id>urn:intern-engine:workday:crowe:/job/Hyderabad-Telangana-India/Junior-AI-Platform-Engineer_R-52641</id>
+    <title>Crowe: Junior AI Platform Engineer</title>
+    <link href="https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Junior-AI-Platform-Engineer_R-52641"/>
+    <updated>2026-11-12T01:02:40Z</updated>
     <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · Hyderabad Telangana India · LLMs, Azure</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:crowe:/job/Hyderabad-Telangana-India/Junior-Software-Engineer-1_R-52653</id>
-    <title>Crowe: Junior Software Engineer 1</title>
-    <link href="https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Junior-Software-Engineer-1_R-52653"/>
-    <updated>2026-11-13T09:58:47Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · Hyderabad Telangana India · Python, Java, C#, TypeScript, JavaScript</summary>
+    <summary>new_grad · Data &amp; ML/AI · Hyderabad Telangana India · Python, Java, C#, JavaScript, SQL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:aiprise:41af4efa-a550-484e-afde-a9f5f3807eca</id>
