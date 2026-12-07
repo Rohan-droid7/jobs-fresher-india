@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-07T07:55:37Z",
+ "generated_at": "2026-12-07T22:40:29Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 22,
+ "count": 23,
  "jobs": [
+  {
+   "id": "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com:21625",
+   "company": "Citco",
+   "title": "Associate Data Analyst",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "Telangana, India",
+   "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625",
+   "posted_at": "2026-12-07",
+   "first_seen_at": "2026-12-07T22:40:29Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [],
+   "source": "oracle"
+  },
   {
    "id": "workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
    "company": "agilon health",
