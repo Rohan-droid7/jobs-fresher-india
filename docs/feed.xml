@@ -5,7 +5,15 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-08T23:17:19Z</updated>
+  <updated>2026-12-09T10:18:44Z</updated>
+  <entry>
+    <id>urn:intern-engine:lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530</id>
+    <title>Aera Technology: Associate Data Scientist – Modeling, Analytics &amp; Pipelines</title>
+    <link href="https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530"/>
+    <updated>2026-12-09T10:18:44Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Data &amp; ML/AI · Pune, India · Python, SQL, PyTorch, TensorFlow, Pandas</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Eurofins:744000165900229</id>
     <title>Eurofins: Infrastructure Workspace IT System Engineer</title>

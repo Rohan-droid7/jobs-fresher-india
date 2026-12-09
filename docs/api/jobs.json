@@ -1,8 +1,33 @@
 {
- "generated_at": "2026-12-08T23:17:19Z",
+ "generated_at": "2026-12-09T10:18:44Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 23,
+ "count": 24,
  "jobs": [
+  {
+   "id": "lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530",
+   "company": "Aera Technology",
+   "title": "Associate Data Scientist – Modeling, Analytics & Pipelines",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "Pune, India",
+   "url": "https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530",
+   "posted_at": "2026-12-09T08:00:33Z",
+   "first_seen_at": "2026-12-09T10:18:44Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Python",
+    "SQL",
+    "PyTorch",
+    "TensorFlow",
+    "Pandas",
+    "AWS",
+    "GCP",
+    "Azure"
+   ],
+   "source": "lever"
+  },
   {
    "id": "smartrecruiters:Eurofins:744000165900229",
    "company": "Eurofins",

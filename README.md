@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**23 open roles · 4 new this week · 5,293 companies tracked · updated Dec 08, 2026 at 23:17 UTC**
+**24 open roles · 5 new this week · 5,293 companies tracked · updated Dec 09, 2026 at 10:18 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -13,10 +13,11 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 **🔔 New roles in your inbox:** [subscribe by email](https://rohan-droid7.github.io/jobs-fresher-india/#subscribe) - one email a day, only when new jobs actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FRohan-droid7%2Fjobs-fresher-india%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## New Grad — Entry Level (All Batches)  (23 open)
+## New Grad — Entry Level (All Batches)  (24 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines 🆕 | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | Eurofins | Infrastructure Workspace IT System Engineer 🆕 | Software | M.Tech/MS | Bengaluru, KA, India | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165900229) |
 | Citco | Associate Data Analyst 🆕 | Data & ML/AI | B.Tech/BS | Telangana, India | Dec 07, 2026 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625) |
 | agilon health | Associate Software Engineer | Software | — | India_Bangalore | Dec 04, 2026 | [Apply](https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1) |
@@ -120,7 +121,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-india/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 15 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 13 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -137,8 +138,6 @@ _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-in
 | ShipBob | Software Development Engineer I | new_grad | 2026-11-26 |
 | Abnormal Security | Software Engineer 1 - Platform & Infrastructure | new_grad | 2026-11-26 |
 | Texas Instruments | System Engineer | new_grad | 2026-11-25 |
-| Eurofins | IT Infrastructure System Engineer - Windows | new_grad | 2026-11-25 |
-| Toast | Software Engineer-I | new_grad | 2026-11-25 |
 
 </details>
 
@@ -157,7 +156,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 97% fetch success · completed in 134.3s · median detection latency 778 min · real posted dates on 91% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 92% fetch success · completed in 256.7s · median detection latency 778 min · real posted dates on 91% of open roles._
 
 ## Platforms Monitored
 
