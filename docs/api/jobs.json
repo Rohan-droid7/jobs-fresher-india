@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T02:36:52Z",
+ "generated_at": "2026-12-10T17:56:58Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 25,
+ "count": 23,
  "jobs": [
   {
    "id": "lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530",
@@ -106,22 +106,6 @@
    "source": "greenhouse"
   },
   {
-   "id": "greenhouse:taketwo:8396767",
-   "company": "Take Two",
-   "title": "Junior HR Technology Analyst",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Other",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/taketwo/jobs/8396767",
-   "posted_at": "2026-12-03T22:29:14-05:00",
-   "first_seen_at": "2026-12-04T04:06:03Z",
-   "salary": null,
-   "stipend": null,
-   "skills": [],
-   "source": "greenhouse"
-  },
-  {
    "id": "lever:aeratechnology:df1fa5a4-db11-4bd1-95a7-79c08b3109d2",
    "company": "Aera Technology",
    "title": "Associate Developer Support Engineer",
@@ -179,29 +163,6 @@
     "LLMs",
     "AWS",
     "GCP",
-    "Docker"
-   ],
-   "source": "ashby"
-  },
-  {
-   "id": "ashby:aiprise:41af4efa-a550-484e-afde-a9f5f3807eca",
-   "company": "AiPrise",
-   "title": "Software Engineer I, Full Stack (Frontend Focused) (Bangalore, India)",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/aiprise/41af4efa-a550-484e-afde-a9f5f3807eca",
-   "posted_at": "2026-11-11T06:30:03.514+00:00",
-   "first_seen_at": "2026-11-11T07:05:08Z",
-   "salary": "₹15L – ₹30L • Offers Bonus",
-   "stipend": null,
-   "skills": [
-    "Python",
-    "TypeScript",
-    "React",
-    "Node.js",
-    "AWS",
     "Docker"
    ],
    "source": "ashby"

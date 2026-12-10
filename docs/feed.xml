@@ -5,7 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-10T02:36:52Z</updated>
+  <updated>2026-12-10T17:56:58Z</updated>
   <entry>
     <id>urn:intern-engine:lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530</id>
     <title>Aera Technology: Associate Data Scientist – Modeling, Analytics &amp; Pipelines</title>
@@ -37,14 +37,6 @@
     <updated>2026-12-04T04:06:03Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · India · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:taketwo:8396767</id>
-    <title>Take Two: Junior HR Technology Analyst</title>
-    <link href="https://job-boards.greenhouse.io/taketwo/jobs/8396767"/>
-    <updated>2026-12-04T04:06:03Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Other · Bangalore, Karnataka, India</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1</id>
@@ -85,14 +77,6 @@
     <updated>2026-11-16T10:42:27Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Hyderabad, Telangana, India</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:aiprise:41af4efa-a550-484e-afde-a9f5f3807eca</id>
-    <title>AiPrise: Software Engineer I, Full Stack (Frontend Focused) (Bangalore, India)</title>
-    <link href="https://jobs.ashbyhq.com/aiprise/41af4efa-a550-484e-afde-a9f5f3807eca"/>
-    <updated>2026-11-11T07:05:08Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · Bengaluru · ₹15L – ₹30L • Offers Bonus · Python, TypeScript, React, Node.js, AWS</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:aiprise:4994f7fc-b974-420f-9823-32d6c493f5c2</id>
