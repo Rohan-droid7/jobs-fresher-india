@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**23 open roles · 3 new this week · 5,293 companies tracked · updated Dec 12, 2026 at 02:24 UTC**
+**23 open roles · 3 new this week · 5,293 companies tracked · updated Dec 12, 2026 at 17:54 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -153,7 +153,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 90% fetch success · completed in 113.4s · median detection latency 778 min · real posted dates on 91% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 92% fetch success · completed in 253.9s · median detection latency 778 min · real posted dates on 91% of open roles._
 
 ## Platforms Monitored
 
