@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-11T09:03:17Z",
+ "generated_at": "2026-12-12T02:24:04Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 22,
+ "count": 23,
  "jobs": [
+  {
+   "id": "greenhouse:verifone:8231733003",
+   "company": "Verifone",
+   "title": "HR Technology Analyst",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Other",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/verifone/jobs/8231733003",
+   "posted_at": "2026-12-11T08:52:25-05:00",
+   "first_seen_at": "2026-12-12T02:24:04Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [],
+   "source": "greenhouse"
+  },
   {
    "id": "lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530",
    "company": "Aera Technology",

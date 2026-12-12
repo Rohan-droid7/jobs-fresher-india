@@ -5,7 +5,15 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-11T09:03:17Z</updated>
+  <updated>2026-12-12T02:24:04Z</updated>
+  <entry>
+    <id>urn:intern-engine:greenhouse:verifone:8231733003</id>
+    <title>Verifone: HR Technology Analyst</title>
+    <link href="https://job-boards.greenhouse.io/verifone/jobs/8231733003"/>
+    <updated>2026-12-12T02:24:04Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Other · Bengaluru, Karnataka, India</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530</id>
     <title>Aera Technology: Associate Data Scientist – Modeling, Analytics &amp; Pipelines</title>
