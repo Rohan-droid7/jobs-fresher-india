@@ -1,8 +1,32 @@
 {
- "generated_at": "2026-12-14T00:45:03Z",
+ "generated_at": "2026-12-14T18:49:13Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 22,
+ "count": 23,
  "jobs": [
+  {
+   "id": "amazon:amazon:10627762",
+   "company": "Amazon",
+   "title": "Systems Development Engineer I, FO Support, FO Support",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support",
+   "posted_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-14T18:49:13Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Python",
+    "Java",
+    "C++",
+    "C#",
+    "Go",
+    "Rust",
+    "Linux"
+   ],
+   "source": "amazon"
+  },
   {
    "id": "greenhouse:verifone:8231733003",
    "company": "Verifone",
