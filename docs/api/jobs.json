@@ -1,24 +1,26 @@
 {
- "generated_at": "2026-12-16T08:30:27Z",
+ "generated_at": "2026-12-16T19:21:54Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
  "count": 24,
  "jobs": [
   {
-   "id": "workday:crowe:/job/Hyderabad-Telangana-India/Junior-AI-Functional-Consultant_R-52642",
-   "company": "Crowe",
-   "title": "Junior AI Functional Consultant",
+   "id": "workday:factset:/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995",
+   "company": "FactSet",
+   "title": "Data Engineer I - Third Party Data Integration",
    "season": "new_grad",
    "season_inferred": false,
    "category": "Data & ML/AI",
-   "location": "Hyderabad Telangana India",
-   "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Junior-AI-Functional-Consultant_R-52642",
+   "location": "Hyderabad, IND",
+   "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995",
    "posted_at": "2026-12-16T00:00:00Z",
-   "first_seen_at": "2026-12-16T08:30:27Z",
+   "first_seen_at": "2026-12-16T19:21:54Z",
    "salary": null,
    "stipend": null,
    "skills": [
-    "LLMs",
-    "Azure"
+    "Python",
+    "SQL",
+    "Pandas",
+    "GraphQL"
    ],
    "source": "workday"
   },
