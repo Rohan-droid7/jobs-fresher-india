@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**23 open roles · 5 new this week · 5,293 companies tracked · updated Dec 15, 2026 at 15:21 UTC**
+**24 open roles · 6 new this week · 5,293 companies tracked · updated Dec 16, 2026 at 08:30 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -19,10 +19,11 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 |---|---|---|---|---|---|---|
 | Amazon | Data Center Security Intern, Data Center Security 🆕 | Data & ML/AI | B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
-## New Grad — Entry Level (All Batches)  (22 open)
+## New Grad — Entry Level (All Batches)  (23 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Crowe | Junior AI Functional Consultant 🆕 | Data & ML/AI | 2+ Yrs<br>M.Tech/MS | Hyderabad Telangana India | Dec 16, 2026 | [Apply](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Junior-AI-Functional-Consultant_R-52642) |
 | Procore Technologies | Software Engineer 1 🆕 | Software | 2+ Yrs<br>B.Tech/BS | IN - India - Bangalore | Dec 15, 2026 | [Apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support 🆕 | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
@@ -158,7 +159,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 90% fetch success · completed in 180.0s · median detection latency 778 min · real posted dates on 91% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 90% fetch success · completed in 378.2s · median detection latency 778 min · real posted dates on 91% of open roles._
 
 ## Platforms Monitored
 
