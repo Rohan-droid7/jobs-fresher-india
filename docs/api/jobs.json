@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T01:49:31Z",
+ "generated_at": "2026-12-17T09:24:47Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 24,
+ "count": 25,
  "jobs": [
   {
    "id": "workday:factset:/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995",
@@ -25,23 +25,36 @@
    "source": "workday"
   },
   {
-   "id": "workday:procore:/job/IN---India---Bangalore/Software-Engineer-1_R0019243",
-   "company": "Procore Technologies",
-   "title": "Software Engineer 1",
+   "id": "lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3",
+   "company": "Welo Global",
+   "title": "Artemis AI Data Rater - English (Canada)",
    "season": "new_grad",
    "season_inferred": false,
-   "category": "Software",
-   "location": "IN - India - Bangalore",
-   "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243",
-   "posted_at": "2026-12-15T00:00:00Z",
-   "first_seen_at": "2026-12-15T15:21:51Z",
-   "salary": null,
+   "category": "Data & ML/AI",
+   "location": "India",
+   "url": "https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3",
+   "posted_at": "2026-12-14T04:45:41Z",
+   "first_seen_at": "2026-12-17T09:24:46Z",
+   "salary": "4–4 USD / per hour wage",
    "stipend": null,
-   "skills": [
-    "Kotlin",
-    "Git"
-   ],
-   "source": "workday"
+   "skills": [],
+   "source": "lever"
+  },
+  {
+   "id": "lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2",
+   "company": "Welo Global",
+   "title": "Artemis AI Data Rater - English (UK)",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "India",
+   "url": "https://jobs.lever.co/weloglobal/412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2",
+   "posted_at": "2026-12-14T04:51:08Z",
+   "first_seen_at": "2026-12-17T09:24:46Z",
+   "salary": "4–4 USD / per hour wage",
+   "stipend": null,
+   "skills": [],
+   "source": "lever"
   },
   {
    "id": "amazon:amazon:10627610",
