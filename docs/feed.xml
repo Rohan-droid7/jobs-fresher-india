@@ -5,14 +5,14 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-17T09:24:47Z</updated>
+  <updated>2026-12-17T17:48:01Z</updated>
   <entry>
-    <id>urn:intern-engine:lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3</id>
-    <title>Welo Global: Artemis AI Data Rater - English (Canada)</title>
-    <link href="https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3"/>
-    <updated>2026-12-17T09:24:46Z</updated>
+    <id>urn:intern-engine:workday:abcfinancial:/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700</id>
+    <title>ABC Fitness: Junior AI Engineer-1</title>
+    <link href="https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700"/>
+    <updated>2026-12-17T17:48:01Z</updated>
     <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
+    <summary>new_grad · Data &amp; ML/AI · Hyderabad Office, India. · Python, Java, TypeScript, LLMs, Node.js</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2</id>
@@ -23,12 +23,12 @@
     <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:factset:/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995</id>
-    <title>FactSet: Data Engineer I - Third Party Data Integration</title>
-    <link href="https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995"/>
-    <updated>2026-12-16T19:21:54Z</updated>
+    <id>urn:intern-engine:lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3</id>
+    <title>Welo Global: Artemis AI Data Rater - English (Canada)</title>
+    <link href="https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3"/>
+    <updated>2026-12-17T09:24:46Z</updated>
     <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · Hyderabad, IND · Python, SQL, Pandas, GraphQL</summary>
+    <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10627610</id>
@@ -133,14 +133,6 @@
     <updated>2026-11-03T07:02:29Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Pune, India</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:solarwinds:4743100005</id>
-    <title>SolarWinds: Associate Software Engineer</title>
-    <link href="https://jobs.solarwinds.com/job-detail/?gh_jid=4743100005&amp;gh_jid=4743100005"/>
-    <updated>2026-11-02T09:59:05Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · Bangalore, India · Java, JavaScript, SQL, Angular</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:stripe:8130876</id>
