@@ -1,31 +1,8 @@
 {
- "generated_at": "2026-12-18T04:29:52Z",
+ "generated_at": "2026-12-18T12:13:42Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 24,
+ "count": 23,
  "jobs": [
-  {
-   "id": "workday:abcfinancial:/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700",
-   "company": "ABC Fitness",
-   "title": "Junior AI Engineer-1",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "Hyderabad Office, India.",
-   "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700",
-   "posted_at": "2026-12-17T00:00:00Z",
-   "first_seen_at": "2026-12-17T17:48:01Z",
-   "salary": null,
-   "stipend": null,
-   "skills": [
-    "Python",
-    "Java",
-    "TypeScript",
-    "LLMs",
-    "Node.js",
-    "Airflow"
-   ],
-   "source": "workday"
-  },
   {
    "id": "lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2",
    "company": "Welo Global",
