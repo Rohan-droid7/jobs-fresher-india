@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:03:49Z",
-  "duration_seconds": 135.8,
+  "generated_at": "2026-12-19T23:47:48Z",
+  "duration_seconds": 145.8,
   "companies_total": 5293,
   "companies_by_source": {
     "greenhouse": 1127,
@@ -22,35 +22,35 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 1750,
-  "fetched_ok": 3401,
-  "fetch_errors": 142,
+  "quarantined": 1724,
+  "fetched_ok": 3466,
+  "fetch_errors": 103,
   "errors_by_source": {
-    "workday": 60,
+    "workday": 81,
     "recruitee": 1,
-    "ashby": 3,
-    "workable": 4,
-    "greenhouse": 74
+    "ashby": 1,
+    "greenhouse": 16,
+    "workable": 4
   },
-  "fetch_success_rate": 0.96,
-  "roles_matched": 14,
+  "fetch_success_rate": 0.971,
+  "roles_matched": 15,
   "roles_cycle_inferred": 0,
-  "dropped_no_year_in_title": 790,
+  "dropped_no_year_in_title": 803,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
     "lever": 5,
     "ashby": 2,
     "amazon": 2,
     "smartrecruiters": 1,
-    "greenhouse": 2,
+    "greenhouse": 3,
     "rippling": 2
   },
   "roles_by_cycle": {
-    "new_grad": 13,
+    "new_grad": 14,
     "2027": 1
   },
   "roles_by_region": {
-    "India": 14
+    "India": 15
   },
   "posted_date_coverage": 0.913,
   "enriched_this_run": 0,
