@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**23 open roles · 4 new this week · 5,293 companies tracked · updated Dec 19, 2026 at 09:01 UTC**
+**23 open roles · 4 new this week · 5,293 companies tracked · updated Dec 19, 2026 at 14:58 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -23,8 +23,8 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Welo Global | Artemis AI Data Rater - English (UK) 🆕 | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2) |
-| Welo Global | Artemis AI Data Rater - English (Canada) 🆕 | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3) |
+| Welo Global | Artemis AI Data Rater - English (UK) | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2) |
+| Welo Global | Artemis AI Data Rater - English (Canada) | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
@@ -161,7 +161,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 92% fetch success · completed in 270.5s · median detection latency 780 min · real posted dates on 91% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 95% fetch success · completed in 157.6s · median detection latency 780 min · real posted dates on 91% of open roles._
 
 ## Platforms Monitored
 
