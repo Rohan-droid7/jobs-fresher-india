@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T23:47:48Z",
+ "generated_at": "2026-12-20T04:08:23Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 23,
+ "count": 22,
  "jobs": [
   {
    "id": "lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2",
@@ -252,26 +252,6 @@
    "salary": null,
    "stipend": null,
    "skills": [],
-   "source": "workday"
-  },
-  {
-   "id": "workday:cigna:/job/Bengaluru-India/Automation-Engineer-Associate-Analysts---Cigna-Healthcare_26013237",
-   "company": "Cigna Group",
-   "title": "Automation Engineer Associate Analyst - Cigna Healthcare",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Bengaluru, India",
-   "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Automation-Engineer-Associate-Analysts---Cigna-Healthcare_26013237",
-   "posted_at": "2026-11-04T00:00:00Z",
-   "first_seen_at": "2026-11-04T12:59:50Z",
-   "salary": null,
-   "stipend": null,
-   "skills": [
-    "Python",
-    "C#",
-    "Azure"
-   ],
    "source": "workday"
   },
   {
