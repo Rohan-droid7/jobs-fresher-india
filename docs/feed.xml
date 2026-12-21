@@ -5,7 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-21T04:39:22Z</updated>
+  <updated>2026-12-21T14:34:54Z</updated>
   <entry>
     <id>urn:intern-engine:lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2</id>
     <title>Welo Global: Artemis AI Data Rater - English (UK)</title>
@@ -87,14 +87,6 @@
     <summary>new_grad · Software · Gurgaon, India · Java, SQL, Spring, Git</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:parspec:33854703-7d89-4bf1-9a08-9555f22cd21b</id>
-    <title>Parspec: Software Engineer - 1 (Backend)</title>
-    <link href="https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b"/>
-    <updated>2026-11-17T15:52:52Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · Hybrid - Bangalore, India · Python, Go, LLMs, AWS, GCP</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:ashby:aiprise:4994f7fc-b974-420f-9823-32d6c493f5c2</id>
     <title>AiPrise: Software Engineer I, Frontend (Bangalore, India)</title>
     <link href="https://jobs.ashbyhq.com/aiprise/4994f7fc-b974-420f-9823-32d6c493f5c2"/>
@@ -117,14 +109,6 @@
     <updated>2026-11-03T07:02:29Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Pune, India</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:stripe:8130876</id>
-    <title>Stripe: Software Engineer, New Grad</title>
-    <link href="https://stripe.com/jobs/search?gh_jid=8130876"/>
-    <updated>2026-10-28T09:48:53Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · Bangalore · Java, JavaScript, Scala</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:rippling:perle:f14c681e-5431-4677-8faa-a7ab38464863</id>
