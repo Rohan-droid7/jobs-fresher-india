@@ -1,23 +1,43 @@
 {
- "generated_at": "2026-12-22T05:57:00Z",
+ "generated_at": "2026-12-22T13:44:29Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 20,
+ "count": 21,
  "jobs": [
   {
-   "id": "lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2",
-   "company": "Welo Global",
-   "title": "Artemis AI Data Rater - English (UK)",
+   "id": "lever:dnb:29bae4fa-f56b-47ad-9e47-4135f3b5f52d",
+   "company": "Dun & Bradstreet",
+   "title": "Data Engineer I (R-20408)",
    "season": "new_grad",
    "season_inferred": false,
    "category": "Data & ML/AI",
-   "location": "India",
-   "url": "https://jobs.lever.co/weloglobal/412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2",
-   "posted_at": "2026-12-14T04:51:08Z",
-   "first_seen_at": "2026-12-17T09:24:46Z",
-   "salary": "4–4 USD / per hour wage",
+   "location": "Hyderabad - India",
+   "url": "https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d",
+   "posted_at": "2026-12-22T07:55:49Z",
+   "first_seen_at": "2026-12-22T13:44:29Z",
+   "salary": null,
    "stipend": null,
-   "skills": [],
+   "skills": [
+    "SQL"
+   ],
    "source": "lever"
+  },
+  {
+   "id": "smartrecruiters:Eurofins:744000168497077",
+   "company": "Eurofins",
+   "title": "Infrastructure Windows IT System Engineer",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "Bengaluru, KA, India",
+   "url": "https://jobs.smartrecruiters.com/Eurofins/744000168497077",
+   "posted_at": "2026-12-22T11:07:50.169Z",
+   "first_seen_at": "2026-12-22T13:44:29Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Azure"
+   ],
+   "source": "smartrecruiters"
   },
   {
    "id": "lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3",
