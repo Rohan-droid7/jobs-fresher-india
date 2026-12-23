@@ -5,7 +5,15 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-23T01:09:40Z</updated>
+  <updated>2026-12-23T09:46:02Z</updated>
+  <entry>
+    <id>urn:intern-engine:workday:boeing:/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1</id>
+    <title>The Boeing Company: Associate Software Engineer - Data Analytics</title>
+    <link href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1"/>
+    <updated>2026-12-23T09:46:02Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Data &amp; ML/AI · IND - Bangalore, India</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:dnb:29bae4fa-f56b-47ad-9e47-4135f3b5f52d</id>
     <title>Dun &amp; Bradstreet: Data Engineer I (R-20408)</title>
@@ -21,14 +29,6 @@
     <updated>2026-12-22T13:44:29Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Bengaluru, KA, India · Azure</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3</id>
-    <title>Welo Global: Artemis AI Data Rater - English (Canada)</title>
-    <link href="https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3"/>
-    <updated>2026-12-17T09:24:46Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10627610</id>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:09:40Z",
+ "generated_at": "2026-12-23T09:46:02Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
  "count": 21,
  "jobs": [
@@ -40,20 +40,20 @@
    "source": "smartrecruiters"
   },
   {
-   "id": "lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3",
-   "company": "Welo Global",
-   "title": "Artemis AI Data Rater - English (Canada)",
+   "id": "workday:boeing:/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1",
+   "company": "The Boeing Company",
+   "title": "Associate Software Engineer - Data Analytics",
    "season": "new_grad",
    "season_inferred": false,
    "category": "Data & ML/AI",
-   "location": "India",
-   "url": "https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3",
-   "posted_at": "2026-12-14T04:45:41Z",
-   "first_seen_at": "2026-12-17T09:24:46Z",
-   "salary": "4–4 USD / per hour wage",
+   "location": "IND - Bangalore, India",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1",
+   "posted_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-23T09:46:02Z",
+   "salary": null,
    "stipend": null,
-   "skills": [],
-   "source": "lever"
+   "skills": null,
+   "source": "workday"
   },
   {
    "id": "amazon:amazon:10627610",
