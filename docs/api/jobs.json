@@ -1,8 +1,33 @@
 {
- "generated_at": "2026-12-24T10:00:39Z",
+ "generated_at": "2026-12-24T18:28:02Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 21,
+ "count": 22,
  "jobs": [
+  {
+   "id": "oracle:ehpv.fa.em2.oraclecloud.com:24962",
+   "company": "DP World",
+   "title": "Group SDE I - P&T Systems",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "India",
+   "url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24962",
+   "posted_at": "2026-12-24",
+   "first_seen_at": "2026-12-24T18:28:02Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Java",
+    "Go",
+    "TypeScript",
+    "JavaScript",
+    "Scala",
+    "React",
+    "Node.js",
+    "Angular"
+   ],
+   "source": "oracle"
+  },
   {
    "id": "lever:dnb:29bae4fa-f56b-47ad-9e47-4135f3b5f52d",
    "company": "Dun & Bradstreet",

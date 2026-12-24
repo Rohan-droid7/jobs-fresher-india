@@ -5,7 +5,15 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-24T10:00:39Z</updated>
+  <updated>2026-12-24T18:28:02Z</updated>
+  <entry>
+    <id>urn:intern-engine:oracle:ehpv.fa.em2.oraclecloud.com:24962</id>
+    <title>DP World: Group SDE I - P&amp;T Systems</title>
+    <link href="https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24962"/>
+    <updated>2026-12-24T18:28:02Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · India · Java, Go, TypeScript, JavaScript, Scala</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:boeing:/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1</id>
     <title>The Boeing Company: Associate Software Engineer - Data Analytics</title>
