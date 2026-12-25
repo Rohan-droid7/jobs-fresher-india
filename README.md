@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**22 open roles · 4 new this week · 5,293 companies tracked · updated Dec 25, 2026 at 01:09 UTC**
+**22 open roles · 4 new this week · 5,293 companies tracked · updated Dec 25, 2026 at 10:01 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -26,7 +26,7 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 | DP World | Group SDE I - P&T Systems 🆕 | Software | B.Tech/BS | India | Dec 24, 2026 | [Apply](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24962) |
 | Dun & Bradstreet | Data Engineer I (R-20408) | Data & ML/AI | B.Tech/BS | Hyderabad - India | Dec 22, 2026 | [Apply](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) |
 | Eurofins | Infrastructure Windows IT System Engineer | Software | B.Tech/BS | Bengaluru, KA, India | Dec 22, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168497077) |
-| The Boeing Company | Associate Software Engineer - Data Analytics 🆕 | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 17, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
+| The Boeing Company | Associate Software Engineer - Data Analytics | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 17, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
@@ -124,7 +124,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-india/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 14 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 13 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -141,7 +141,6 @@ _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-in
 | Amazon | Software Development Engineer I | new_grad | 2026-12-15 |
 | Amazon | Software Development Engineer I FTC | new_grad | 2026-12-15 |
 | agilon health | Associate Software Engineer | new_grad | 2026-12-13 |
-| Citco | Associate Data Analyst | new_grad | 2026-12-11 |
 
 </details>
 
@@ -160,7 +159,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 93% fetch success · completed in 115.8s · median detection latency 780 min · real posted dates on 90% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 93% fetch success · completed in 151.5s · median detection latency 780 min · real posted dates on 90% of open roles._
 
 ## Platforms Monitored
 
