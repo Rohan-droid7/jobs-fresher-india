@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:59:33Z",
-  "duration_seconds": 94.1,
+  "generated_at": "2026-12-26T09:32:43Z",
+  "duration_seconds": 89.2,
   "companies_total": 5293,
   "companies_by_source": {
     "greenhouse": 1127,
@@ -22,20 +22,19 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 1721,
-  "fetched_ok": 3391,
-  "fetch_errors": 181,
+  "quarantined": 1723,
+  "fetched_ok": 3429,
+  "fetch_errors": 141,
   "errors_by_source": {
-    "workday": 116,
-    "lever": 1,
-    "greenhouse": 62,
+    "workday": 127,
+    "oracle": 3,
     "ashby": 1,
-    "oracle": 1
+    "greenhouse": 10
   },
-  "fetch_success_rate": 0.949,
+  "fetch_success_rate": 0.961,
   "roles_matched": 14,
   "roles_cycle_inferred": 0,
-  "dropped_no_year_in_title": 771,
+  "dropped_no_year_in_title": 779,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
     "lever": 4,
