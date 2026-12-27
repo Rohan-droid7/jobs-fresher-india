@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**22 open roles · 4 new this week · 5,293 companies tracked · updated Dec 27, 2026 at 04:51 UTC**
+**22 open roles · 4 new this week · 5,293 companies tracked · updated Dec 27, 2026 at 12:53 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -124,7 +124,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-india/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 13 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 12 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -140,7 +140,6 @@ _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-in
 | Crowe | Junior AI Functional Consultant | new_grad | 2026-12-16 |
 | Amazon | Software Development Engineer I | new_grad | 2026-12-15 |
 | Amazon | Software Development Engineer I FTC | new_grad | 2026-12-15 |
-| agilon health | Associate Software Engineer | new_grad | 2026-12-13 |
 
 </details>
 
@@ -159,7 +158,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 95% fetch success · completed in 152.1s · median detection latency 778 min · real posted dates on 90% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 86% fetch success · completed in 243.6s · median detection latency 778 min · real posted dates on 90% of open roles._
 
 ## Platforms Monitored
 
