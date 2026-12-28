@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**22 open roles · 4 new this week · 5,293 companies tracked · updated Dec 28, 2026 at 00:45 UTC**
+**21 open roles · 4 new this week · 5,293 companies tracked · updated Dec 28, 2026 at 10:59 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -19,7 +19,7 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 |---|---|---|---|---|---|---|
 | Amazon | Data Center Security Intern, Data Center Security | Data & ML/AI | B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
-## New Grad — Entry Level (All Batches)  (21 open)
+## New Grad — Entry Level (All Batches)  (20 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
@@ -29,7 +29,6 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 | The Boeing Company | Associate Software Engineer - Data Analytics | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 17, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
-| Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | Eurofins | Infrastructure Workspace IT System Engineer | Software | M.Tech/MS | Bengaluru, KA, India | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165900229) |
 | Point72 | System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune | Software | — | India | Dec 03, 2026 | [Apply](https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002) |
 | Aera Technology | Associate Developer Support Engineer | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
@@ -124,10 +123,11 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-india/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 12 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 13 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | new_grad | 2026-12-28 |
 | Welo Global | Artemis AI Data Rater - English (Canada) | new_grad | 2026-12-23 |
 | Welo Global | Artemis AI Data Rater - English (UK) | new_grad | 2026-12-22 |
 | Parspec | Software Engineer - 1 (Backend) | new_grad | 2026-12-21 |
@@ -158,7 +158,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 96% fetch success · completed in 120.9s · median detection latency 778 min · real posted dates on 90% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 91% fetch success · completed in 130.0s · median detection latency 778 min · real posted dates on 90% of open roles._
 
 ## Platforms Monitored
 
