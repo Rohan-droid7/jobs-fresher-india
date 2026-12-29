@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T17:02:10Z",
+ "generated_at": "2026-12-29T23:18:58Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 21,
+ "count": 22,
  "jobs": [
   {
    "id": "oracle:ehpv.fa.em2.oraclecloud.com:24962",
@@ -158,6 +158,22 @@
     "Azure"
    ],
    "source": "smartrecruiters"
+  },
+  {
+   "id": "workday:aptiv:/job/Bangalore-India/System-Engineer---Automotive-Data-Management-12--yrs--Perception-Systems_J000698162",
+   "company": "Aptiv",
+   "title": "System Engineer – Automotive Data Management(12+ yrs)_Perception Systems",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "Bangalore, India",
+   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/Bangalore-India/System-Engineer---Automotive-Data-Management-12--yrs--Perception-Systems_J000698162",
+   "posted_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-29T23:18:58Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [],
+   "source": "workday"
   },
   {
    "id": "greenhouse:point72:8932971002",
