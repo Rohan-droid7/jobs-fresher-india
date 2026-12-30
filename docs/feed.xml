@@ -5,7 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-30T13:54:08Z</updated>
+  <updated>2026-12-30T21:08:53Z</updated>
   <entry>
     <id>urn:intern-engine:workday:aptiv:/job/Bangalore-India/System-Engineer---Automotive-Data-Management-12--yrs--Perception-Systems_J000698162</id>
     <title>Aptiv: System Engineer – Automotive Data Management(12+ yrs)_Perception Systems</title>
@@ -13,6 +13,14 @@
     <updated>2026-12-29T23:18:58Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Data &amp; ML/AI · Bangalore, India</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ehpv.fa.em2.oraclecloud.com:24962</id>
+    <title>DP World: Group SDE I - P&amp;T Systems</title>
+    <link href="https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24962"/>
+    <updated>2026-12-24T18:28:02Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · India · Java, Go, TypeScript, JavaScript, Scala</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:boeing:/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1</id>
