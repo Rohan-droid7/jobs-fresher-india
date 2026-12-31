@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**23 open roles · 2 new this week · 5,293 companies tracked · updated Dec 31, 2026 at 05:31 UTC**
+**22 open roles · 1 new this week · 5,293 companies tracked · updated Dec 31, 2026 at 14:04 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -19,11 +19,10 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 |---|---|---|---|---|---|---|
 | Amazon | Data Center Security Intern, Data Center Security | Data & ML/AI | B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
-## New Grad — Entry Level (All Batches)  (22 open)
+## New Grad — Entry Level (All Batches)  (21 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| DP World | Group SDE I - P&T Systems | Software | B.Tech/BS | India | Dec 24, 2026 | [Apply](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24962) |
 | Dun & Bradstreet | Data Engineer I (R-20408) | Data & ML/AI | B.Tech/BS | Hyderabad - India | Dec 22, 2026 | [Apply](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) |
 | Eurofins | Infrastructure Windows IT System Engineer | Software | B.Tech/BS | Bengaluru, KA, India | Dec 22, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168497077) |
 | The Boeing Company | Associate Software Engineer - Data Analytics | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 17, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
@@ -129,6 +128,7 @@ _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-in
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| DP World | Group SDE I - P&T Systems | new_grad | 2026-12-31 |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | new_grad | 2026-12-28 |
 | Welo Global | Artemis AI Data Rater - English (Canada) | new_grad | 2026-12-23 |
 | Welo Global | Artemis AI Data Rater - English (UK) | new_grad | 2026-12-22 |
@@ -138,7 +138,6 @@ _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-in
 | ABC Fitness | Junior AI Engineer-1 | new_grad | 2026-12-18 |
 | SolarWinds | Associate Software Engineer | new_grad | 2026-12-17 |
 | FactSet | Data Engineer I - Third Party Data Integration | new_grad | 2026-12-17 |
-| Procore Technologies | Software Engineer 1 | new_grad | 2026-12-17 |
 
 </details>
 
@@ -157,7 +156,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 95% fetch success · completed in 150.9s · median detection latency 778 min · real posted dates on 91% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 91% fetch success · completed in 205.6s · median detection latency 778 min · real posted dates on 90% of open roles._
 
 ## Platforms Monitored
 
