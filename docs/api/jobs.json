@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T21:08:53Z",
+ "generated_at": "2026-12-31T05:31:43Z",
  "source": "https://github.com/Rohan-droid7/jobs-fresher-india",
- "count": 22,
+ "count": 23,
  "jobs": [
   {
    "id": "oracle:ehpv.fa.em2.oraclecloud.com:24962",
@@ -231,6 +231,27 @@
     "Git"
    ],
    "source": "lever"
+  },
+  {
+   "id": "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2435232",
+   "company": "Cummins",
+   "title": "Data Engineer 1",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "Pune, Maharashtra, India",
+   "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2435232",
+   "posted_at": "2026-11-12",
+   "first_seen_at": "2026-11-12T13:04:09Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "SQL",
+    "LLMs",
+    "Hadoop",
+    "MongoDB"
+   ],
+   "source": "oracle"
   },
   {
    "id": "ashby:aiprise:4994f7fc-b974-420f-9823-32d6c493f5c2",

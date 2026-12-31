@@ -5,7 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/jobs-fresher-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/jobs-fresher-india"/>
-  <updated>2026-12-30T21:08:53Z</updated>
+  <updated>2026-12-31T05:31:43Z</updated>
   <entry>
     <id>urn:intern-engine:workday:aptiv:/job/Bangalore-India/System-Engineer---Automotive-Data-Management-12--yrs--Perception-Systems_J000698162</id>
     <title>Aptiv: System Engineer – Automotive Data Management(12+ yrs)_Perception Systems</title>
@@ -101,6 +101,14 @@
     <updated>2026-11-18T09:57:54Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Gurgaon, India · Java, SQL, Spring, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2435232</id>
+    <title>Cummins: Data Engineer 1</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2435232"/>
+    <updated>2026-11-12T13:04:09Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Data &amp; ML/AI · Pune, Maharashtra, India · SQL, LLMs, Hadoop, MongoDB</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:aiprise:4994f7fc-b974-420f-9823-32d6c493f5c2</id>
