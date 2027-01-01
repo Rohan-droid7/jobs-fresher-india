@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**22 open roles · 1 new this week · 5,293 companies tracked · updated Jan 01, 2027 at 05:54 UTC**
+**22 open roles · 1 new this week · 5,293 companies tracked · updated Jan 01, 2027 at 14:47 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -124,7 +124,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-india/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 8 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 7 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -135,7 +135,6 @@ _42 companies on the [full radar](https://rohan-droid7.github.io/jobs-fresher-in
 | Parspec | Software Engineer - 1 (Backend) | new_grad | 2026-12-21 |
 | Stripe | Software Engineer, New Grad | new_grad | 2026-12-21 |
 | Cigna Group | Automation Engineer Associate Analyst - Cigna Healthcare | new_grad | 2026-12-20 |
-| ABC Fitness | Junior AI Engineer-1 | new_grad | 2026-12-18 |
 
 </details>
 
@@ -154,7 +153,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,293 companies across 18 ATS platforms · 91% fetch success · completed in 274.2s · median detection latency 778 min · real posted dates on 90% of open roles._
+_Engine (last run): 5,293 companies across 18 ATS platforms · 93% fetch success · completed in 400.7s · median detection latency 778 min · real posted dates on 90% of open roles._
 
 ## Platforms Monitored
 
